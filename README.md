@@ -2,6 +2,9 @@
 
 Dive into the Salesforce platform and channel its capabilities to redefine your job application tracking experience. This capstone project, a part of Cloud Code Academy's curriculum, aims to cultivate a proficient Salesforce developer out of you.
 
+## My Project Documentation
+- [My Google Doc - Project Documentation](https://docs.google.com/document/d/1AcadrO5hAchuF4tUMKCVHdptElIDcMUa9uM7D-aAPik/edit?usp=sharing)
+
 ## About This Project 📖
 
 Job searching can often become chaotic. With this project, we bring structure and efficiency into the process. Using Salesforce's versatile capabilities, you'll be building features that keep track of applications and add layers of automation, integration, and validation.
